@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Online Course Website</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        .error-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 70vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .error-container {
+            max-width: 600px;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .error-code {
+            font-size: 120px;
+            font-weight: 900;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            background: linear-gradient(45deg, #fff, #f0f0f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .error-message {
+            font-size: 28px;
+            font-weight: 600;
+            margin: 20px 0;
+        }
+
+        .error-description {
+            font-size: 16px;
+            margin: 20px 0;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .error-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .error-actions {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .error-actions a {
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid white;
+        }
+
+        .error-actions .home-btn {
+            background-color: white;
+            color: #667eea;
+            border-color: white;
+        }
+
+        .error-actions .home-btn:hover {
+            background-color: transparent;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .error-actions .help-btn {
+            background-color: transparent;
+            color: white;
+        }
+
+        .error-actions .help-btn:hover {
+            background-color: white;
+            color: #667eea;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .error-code {
+                font-size: 80px;
+            }
+
+            .error-message {
+                font-size: 24px;
+            }
+
+            .error-description {
+                font-size: 14px;
+            }
+
+            .error-icon {
+                font-size: 60px;
+            }
+
+            .error-actions {
+                flex-direction: column;
+            }
+
+            .error-actions a {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="premium-loader">
+        <div class="loader-ring"></div>
+        <div class="loader-ring"></div>
+        <div class="loader-ring"></div>
+
+        <div class="loader-logo">
+            <img src="logo.webp" alt="Logo">
+        </div>
+    </div>
+    
+    <!-- JavaScript File -->
+    <script src="script.js" defer></script>
+
+    <header class="top-offer">
+        <div class="offer-track">
+            <span>
+                🔥 Ends in 3h 34m 52s. New to Stackly? Shop now to get a limited-time offer.
+                &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+                📚 Learn from 250,000+ courses.
+                &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+                🚀 Special discount available today only!
+            </span>
+            <span>
+                🔥 Ends in 3h 34m 52s. New to Stackly? Shop now to get a limited-time offer.
+                &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+                📚 Learn from 250,000+ courses.
+                &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+                🚀 Special discount available today only!
+            </span>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="logo.webp" alt="Logo">
+            </a>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Explore</a>
+            <a href="index.html">Subscribe</a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search for anything">
+        </div>
+
+        <div class="menu-links">
+            <a href="index.html">Business</a>
+            <a href="index.html">Teach</a>
+        </div>
+
+        <div class="nav-buttons">
+            
+            <a href="index.html" class="login-btn">Log in</a>
+            
+        </div>
+        
+        <!-- Hamburger Menu -->
+        <div class="hamburger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <h2>Menu</h2>
+            <button class="close-menu">&times;</button>
+        </div>
+        <div class="mobile-menu-content">
+            <a href="index.html" class="mobile-menu-link">Explore</a>
+            <a href="index.html" class="mobile-menu-link">Subscribe</a>
+            <a href="index.html" class="mobile-menu-link">Business</a>
+            <a href="index.html" class="mobile-menu-link">Teach</a>
+            <a href="index.html" class="mobile-menu-link">Log in</a>
+            <a href="index.html" class="mobile-menu-link mobile-signup">Sign up</a>
+        </div>
+        <div class="mobile-overlay"></div>
+    </div>
+
+    <!-- 404 Error Section -->
+    <section class="error-section">
+        <div class="error-container">
+            <div class="error-icon">
+                <i class="fas fa-exclamation-triangle"></i>
+            </div>
+
+            <h1 class="error-code">404</h1>
+
+            <h2 class="error-message">Oops! Page Not Found</h2>
+
+            <p class="error-description">
+                The page you're looking for doesn't exist or has been moved. 
+                Don't worry, let's get you back on track!
+            </p>
+
+            <div class="error-actions">
+                <a href="index.html" class="home-btn">
+                    <i class="fas fa-home"></i> Back to Home
+                </a>
+                <a href="index.html" class="help-btn">
+                    <i class="fas fa-headset"></i> Get Help
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- Logo & Links -->
+            <div class="footer-column">
+                <a href="index.html">
+                    <img src="logo.webp" alt="Stackly Logo" class="footer-logo">
+                </a>
+
+                <ul>
+                    <li><a href="#">Documents</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Live Sessions</a></li>
+                    <li><a href="#">Code of Conduct</a></li>
+                    <li><a href="#">Information</a></li>
+                </ul>
+            </div>
+
+            <!-- Certification -->
+            <div class="footer-column">
+                <h3>Certifications</h3>
+
+                <p>
+                    Industry-recognized certifications and
+                    professional learning programs.
+                </p>
+
+                <div class="certificate-box">
+                    <span>🏆 Certified Learning Platform</span>
+                </div>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+
+                <p>
+                    For any queries regarding courses,
+                    certifications, subscriptions or support.
+                </p>
+
+                <p>
+                    Stackly Learning Pvt Ltd<br>
+                    Bangalore, India<br>
+                    +91 9876543210<br>
+                    support@stackly.com
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Stackly. All Rights Reserved.</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
